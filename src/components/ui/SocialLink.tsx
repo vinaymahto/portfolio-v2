@@ -1,6 +1,7 @@
 "use client";
 
-import { Github, Linkedin, Twitter, Mail, ExternalLink } from "lucide-react";
+import { Mail, ExternalLink } from "lucide-react";
+import { Github, Linkedin, Twitter } from "lucide-brands";
 
 const ICONS: Record<string, React.ComponentType<{ size?: number }>> = {
   github: Github,
