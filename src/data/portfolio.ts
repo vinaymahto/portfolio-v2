@@ -22,7 +22,7 @@ export const profile = {
   githubUsername: "vinaymahto",
   description:
     "I am a Full Stack Software Engineer building fast, scalable web applications and clean digital experiences.",
-  images: ["/profile.png", "/anime.png"],
+  images: ["/anime.png", "/profile.png"],
 };
 
 export const socials: SocialItem[] = [
@@ -222,5 +222,97 @@ export const projects: ProjectItem[] = [
       { name: "Express", icon: "express", color: "#000000" },
       { name: "Mongoose", icon: "mongoose", color: "#880000" },
     ],
+  },
+];
+
+export type BookItem = {
+  title: string;
+  author: string;
+  cover: string;
+  spineColor: string;
+  height: number;
+  link?: string;
+  note?: string;
+};
+
+export const books: BookItem[] = [
+  {
+    title: "Atomic Habits",
+    author: "James Clear",
+    cover: "/books/atomic-habits.jpg",
+    spineColor: "#1f2937",
+    height: 165,
+    note: "Tiny changes, remarkable results.",
+  },
+  {
+    title: "Deep Work",
+    author: "Cal Newport",
+    cover: "/books/deep-work.jpg",
+    spineColor: "#7c2d12",
+    height: 155,
+    note: "Focus is the new IQ in the knowledge economy.",
+  },
+  {
+    title: "Clean Code",
+    author: "Robert C. Martin",
+    cover: "/books/clean-code.jpg",
+    spineColor: "#0f766e",
+    height: 172,
+    note: "Code is read much more often than it is written.",
+  },
+  {
+    title: "The Pragmatic Programmer",
+    author: "Hunt & Thomas",
+    cover: "/books/pragmatic-programmer.jpg",
+    spineColor: "#4338ca",
+    height: 160,
+    note: "Care about your craft.",
+  },
+];
+
+export const quote = {
+  text: "Work hard— your family is still waiting to see you win",
+  author: "Unknown",
+};
+
+
+
+export type MovieItem = {
+  title: string;
+  year: string;
+  cover: string; // poster (2:3 ratio) in /public/movies/
+  accent: string; // gradient/accent color for the film card
+  note?: string;
+  link?: string;
+};
+
+export const movies: MovieItem[] = [
+  {
+    title: "Interstellar",
+    year: "2014",
+    cover: "/movies/interstellar.jpg",
+    accent: "#1e3a8a",
+    note: "Love is the one thing we're capable of perceiving that transcends time and space.",
+  },
+  {
+    title: "3 Idiots",
+    year: "2009",
+    cover: "/movies/3-idiots.jpg",
+    accent: "#b45309",
+    note: "All is well.",
+  },
+  {
+    title: "The Pursuit of Happyness",
+    year: "2006",
+    cover: "/movies/pursuit.jpg",
+    accent: "#065f46",
+    note: "Don't ever let somebody tell you you can't do something.",
+  },
+  {
+    title: "Spirited Away",
+    year: "2001",
+    cover: "/movies/spirited-away.jpg",
+    accent: "#7f1d1d",
+    note: "Once you've met someone, you never really forget them.",
   },
 ];

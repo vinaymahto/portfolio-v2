@@ -21,7 +21,7 @@ const ICONS = {
 
 export default function ProfileSidebar() {
   return (
-    <aside className="flex w-full flex-col items-start border-b border-neutral-200 bg-white p-6 transition-colors dark:border-neutral-800 dark:bg-neutral-950 lg:border-b-0 lg:border-r">
+    <aside className="flex w-full flex-col items-start">
       {/* 1. Image — flips on hover, resets when cursor leaves */}
       <div className="group relative mb-6 h-44 w-44 perspective-[1000px]">
         <div className="relative h-full w-full transform-3d transition-transform duration-2000 group-hover:transform-[rotateY(180deg)]">
@@ -73,7 +73,7 @@ export default function ProfileSidebar() {
 
               {/* Hover card — ONLY rendered if showHoverCard is true */}
               {item.showHoverCard && item.hover && (
-                <div className="pointer-events-none absolute left-full top-0 z-50 ml-3 w-80 translate-y-1 opacity-0 shadow-2xl transition-all duration-200 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100">
+                <div className="pointer-events-none absolute left-full top-0 z-100 ml-3 w-80 translate-y-1 opacity-0 shadow-2xl transition-all duration-200 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100">
                   <div className="overflow-hidden rounded-2xl border border-neutral-200 bg-white text-black">
                     <div className="flex items-center justify-between px-4 py-2.5">
                       <Icon size={16} className="text-black" />
