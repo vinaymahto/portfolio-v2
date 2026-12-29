@@ -19,6 +19,7 @@ export type SocialItem = {
 };
 export const profile = {
   name: "Vinay Mahto",
+  githubUsername: "vinaymahto",
   description:
     "I am a Full Stack Software Engineer building fast, scalable web applications and clean digital experiences.",
   images: ["/profile.png", "/anime.png"],
