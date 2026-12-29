@@ -92,7 +92,7 @@ export default function ProfileSidebar() {
                         className="h-24 w-full object-cover"
                       />
                     ) : (
-                      <div className="h-16 w-full bg-gradient-to-r from-neutral-200 to-neutral-300" />
+                      <div className="h-16 w-full bg-linear-to-r from-neutral-200 to-neutral-300" />
                     )}
 
                     <div className="px-4 pb-4">

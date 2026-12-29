@@ -121,3 +121,105 @@ export const about = {
     { text: "." },
   ],
 };
+
+export const techStack = [
+  // Languages
+  { name: "JavaScript", icon: "javascript", color: "#F7DF1E" },
+  { name: "TypeScript", icon: "typescript", color: "#3178C6" },
+  { name: "Python", icon: "python", color: "#3776AB" },
+  { name: "Java", icon: "java", color: "#f89820" },
+
+  // Frontend
+  { name: "React", icon: "react", color: "#61DAFB" },
+  { name: "Next.js", icon: "nextjs", color: "#000000" },
+  { name: "Tailwind CSS", icon: "tailwind", color: "#38BDF8" },
+  { name: "HTML", icon: "html", color: "#E34F26" },
+  { name: "CSS", icon: "css", color: "#1572B6" },
+
+  // Backend
+  { name: "Node.js", icon: "nodejs", color: "#339933" },
+  { name: "Express.js", icon: "express", color: "#000000" },
+
+  // Database
+  { name: "PostgreSQL", icon: "postgresql", color: "#4169E1" },
+  { name: "Supabase", icon: "supabase", color: "#3ECF8E" },
+  { name: "Prisma", icon: "prisma", color: "#2D3748" },
+  { name: "Mongoose", icon: "mongoose", color: "#880000" },
+
+  // Tools
+  { name: "Git", icon: "git", color: "#F05032" },
+  { name: "GitHub", icon: "github", color: "#181717" },
+  { name: "Docker", icon: "docker", color: "#2496ED" },
+  { name: "Postman", icon: "postman", color: "#FF6C37" },
+];
+
+export type ProjectItem = {
+  title: string;
+  subtitle: string;
+  description: string;
+  image: string;
+  link: string;
+  status: "Working" | "Completed" | "Building";
+  tech: {
+    name: string;
+    icon: string;
+    color: string;
+  }[];
+};
+
+export const projects: ProjectItem[] = [
+  {
+    title: "CivicSense",
+    subtitle: "Civic Issue Reporting and Resolution Platform",
+    description:
+      "Designed a platform enabling citizens to report local issues with photos and location, track complaints through Pending, In Progress, and Resolved statuses, and a centralized admin dashboard for managing complaints.",
+    image: "/projects/civic-sense.png",
+    link: "https://github.com/vinaymahto",
+    status: "Working",
+    tech: [
+      { name: "Next.js", icon: "nextjs", color: "#000000" },
+      { name: "React", icon: "react", color: "#61DAFB" },
+      { name: "TypeScript", icon: "typescript", color: "#3178C6" },
+      { name: "Tailwind CSS", icon: "tailwind", color: "#38BDF8" },
+      { name: "Node.js", icon: "nodejs", color: "#339933" },
+      { name: "Express", icon: "express", color: "#000000" },
+      { name: "Mongoose", icon: "mongoose", color: "#880000" },
+    ],
+  },
+  {
+    title: "TeamOS AI",
+    subtitle: "AI-Powered Team Workspace",
+    description:
+      "Centralized workspace connecting projects, tasks, meetings, docs, and GitHub activity with AI meeting summaries, action-item extraction, semantic search, blocker detection, RBAC, and approval-based AI actions.",
+    image: "/projects/teamos-ai.png",
+    link: "https://github.com/vinaymahto",
+    status: "Working",
+    tech: [
+      { name: "Next.js", icon: "nextjs", color: "#000000" },
+      { name: "React", icon: "react", color: "#61DAFB" },
+      { name: "TypeScript", icon: "typescript", color: "#3178C6" },
+      { name: "Node.js", icon: "nodejs", color: "#339933" },
+      { name: "PostgreSQL", icon: "postgresql", color: "#4169E1" },
+      { name: "Prisma", icon: "prisma", color: "#2D3748" },
+      { name: "AI/LLM APIs", icon: "openai", color: "#10A37F" },
+    ],
+  },
+  {
+    title: "Session",
+    subtitle: "Productivity & Focus Tracking Web App",
+    description:
+      "Productivity web application featuring an interactive clock, stopwatch, and countdown timer, plus an analytics dashboard displaying total tracked time, daily activity, average focus duration, and consistency streaks.",
+    image: "/projects/session.png",
+    link: "https://github.com/vinaymahto",
+    status: "Working",
+    tech: [
+      { name: "Next.js", icon: "nextjs", color: "#000000" },
+      { name: "React", icon: "react", color: "#61DAFB" },
+      { name: "TypeScript", icon: "typescript", color: "#3178C6" },
+      { name: "Tailwind CSS", icon: "tailwind", color: "#38BDF8" },
+      { name: "Node.js", icon: "nodejs", color: "#339933" },
+      { name: "Express", icon: "express", color: "#000000" },
+      { name: "Mongoose", icon: "mongoose", color: "#880000" },
+    ],
+  },
+];

@@ -2,7 +2,7 @@ import { about } from "@/data/portfolio";
 
 export default function BioSection() {
   return (
-    <section className="space-y-6 text-lg leading-[1.8] text-neutral-600 dark:text-neutral-400">
+    <section className="space-y-6 text-lg leading-[1.7] text-neutral-600 dark:text-neutral-400">
       <p>
         {about.paragraph1.map((part, i) => (
           <span
