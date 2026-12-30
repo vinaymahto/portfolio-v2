@@ -1,36 +1,137 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vinay Mahto — Developer Portfolio
 
-## Getting Started
+A modern, responsive personal portfolio built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**. Features light/dark mode, an animated tech stack marquee, project cards, live GitHub contributions heatmap, interactive bookshelf & movie reel, and social hover cards.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+- **Dark / Light Mode** — sticky floating toggle with saved preference (`localStorage`)
+- **Sticky Profile Sidebar** — avatar with slow 3D flip on hover, italic serif headings, vertical dashed social pills
+- **Social Hover Cards** — floating profile previews for Twitter/X, GitHub, and LinkedIn
+- **Bio Section** — key phrases highlighted in bright text
+- **Tech Stack Marquee** — infinite horizontal scroll with real brand icons
+- **Projects Grid** — 2-column responsive cards with overlapping tech badges, status pills, and grid/list toggle
+- **GitHub Activity** — live circular contribution heatmap fetched from `vinaymahto` + latest commits
+- **Personal Section** — expandable Bookshelf (vertical spines) and Movies reel (cinematic cards) with click-to-view details
+- **Quote Section** — elegant italic serif quote card
+- **Fully Responsive** — mobile-first layout, single column below `lg`, sticky sidebar on desktop
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| Framework | Next.js (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS v4 |
+| Icons | `lucide-react`, `lucide-brands`, `react-icons` |
+| Fonts | Instrument Serif (italic headings), Poppins (body) |
+| Data | GitHub public API + GitHub Contributions API |
+| Deployment | Vercel |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+
+- npm / pnpm / yarn
+
+### Installation
 
 ```bash
+git clone https://github.com/vinaymahto/my-portfolio.git
+cd my-portfolio
+npm install
+Run Development Server
+bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Open http://localhost:3000 in your browser.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Build for Production
+bash
+npm run build
+npm start
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+📁 Project Structure
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+my-portfolio/
+├── public/
+│   ├── profile.png              # Main profile image
+│   ├── anime.png                # Hover flip image
+│   ├── avatar.png               # Social hover card avatar
+│   ├── twitter-banner.png       # Twitter hover card banner
+│   ├── linkedin-banner.png      # LinkedIn hover card banner
+│   ├── projects/
+│   │   ├── civic-sense.png
+│   │   ├── teamos-ai.png
+│   │   └── session.png
+│   ├── books/
+│   │   └── ...                  # Book covers
+│   └── movies/
+│       └── ...                  # Movie posters
+├── src/
+│   ├── app/
+│   │   ├── globals.css          # Theme tokens, fonts, marquee, scrollbar
+│   │   ├── layout.tsx           # Fonts & metadata
+│   │   └── page.tsx             # Main two-column layout
+│   ├── components/
+│   │   ├── sections/
+│   │   │   ├── ProfileSidebar.tsx
+│   │   │   ├── BioSection.tsx
+│   │   │   ├── TechStack.tsx
+│   │   │   ├── ProjectsSection.tsx
+│   │   │   ├── GithubHeatmap.tsx
+│   │   │   ├── PersonalSection.tsx
+│   │   │   └── QuoteSection.tsx
+│   │   └── ui/
+│   │       └── ThemeToggle.tsx
+│   ├── data/
+│   │   └── portfolio.ts         # All content lives here
+│   └── lib/
+└── package.json
+✏️ Editing Content
+Almost all personal content lives in src/data/portfolio.ts:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Export	What it controls
+profile	Name, description, GitHub username, profile images
+socials	Social links + hover card profile data
+about	Right-column bio paragraphs and highlighted phrases
+techStack	Tech pill names, icons, and colors
+projects	Project cards (title, subtitle, description, image, tech, status)
+books	Bookshelf items
+movies	Movies reel items
+quote	Quote text and author
+🖼️ Image Checklist
+Place these files in public/:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+profile.png — main avatar
 
-## Deploy on Vercel
+anime.png — image shown when avatar flips on hover
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+avatar.png — avatar used in social hover cards
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+twitter-banner.png — Twitter/X hover card banner
+
+linkedin-banner.png — LinkedIn hover card banner
+
+projects/civic-sense.png
+
+projects/teamos-ai.png
+
+projects/session.png
+
+books/… — covers for books in books array
+
+movies/… — posters for movies in movies array
+
+🔗 Social Links
+GitHub: github.com/vinaymahto
+
+Twitter/X: x.com/vinaytwtt
+
+LinkedIn: linkedin.com/in/vinay-kumar-38357233a

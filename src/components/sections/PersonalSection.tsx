@@ -85,7 +85,7 @@ export default function PersonalSection() {
                   <div
                     ref={booksShelfRef}
                     onMouseDown={makeDragHandler(booksShelfRef)}
-                    className="flex cursor-grab select-none items-end gap-[6px] overflow-x-auto pb-2 active:cursor-grabbing"
+                    className="flex cursor-grab select-none items-end gap-1.5 overflow-x-auto pb-2 active:cursor-grabbing"
                     style={{ scrollbarWidth: "none" }}
                   >
                     {books.map((book) => (
@@ -226,7 +226,7 @@ export default function PersonalSection() {
                           alt={movie.title}
                           className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
                         />
-                        <div className="relative z-10 bg-gradient-to-t from-black/85 via-black/30 to-transparent p-2 text-white">
+                        <div className="relative z-10 bg-linear-to-t from-black/85 via-black/30 to-transparent p-2 text-white">
                           <p className="text-xs font-semibold leading-tight">
                             {movie.title}
                           </p>

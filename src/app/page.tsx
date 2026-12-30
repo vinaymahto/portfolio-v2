@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-white text-neutral-900 transition-colors dark:bg-neutral-950 dark:text-neutral-100">
       {/* Fixed Theme Toggle */}
-      <div className="fixed right-4 top-4 z-[200] sm:right-6 sm:top-6">
+      <div className="fixed right-4 top-4 z-200 sm:right-6 sm:top-6">
         <div className="rounded-full bg-white/80 p-1 shadow-sm backdrop-blur-md dark:bg-neutral-900/80">
           <ThemeToggle />
         </div>
